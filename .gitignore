@@ -1,0 +1,15 @@
+# 仮想環境
+.venv
+
+# データ
+data/*
+!data/.gitkeep
+
+# ツール・キャッシュ
+.pytest_cache
+.vscode
+.ruff_cache
+.mypy_cache
+
+# Pythonコンパイル済みファイル
+**/__pycache__
